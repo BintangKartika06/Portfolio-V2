@@ -10,7 +10,7 @@ export const projects = [
     summary: 'A premier culinary and lifestyle brand under Double Six Group, featuring custom location portals and interactive digital dining experiences.',
     description: "Milk & Madu is one of the outlets under Double Six Group. I handled the Location and What's On pages — built on WordPress with custom code and GSAP animations.",
     liveUrl: 'https://milkandmadu.com/',
-    tools: ['WordPress', 'GSAP'],
+    tools: ['WordPress', 'GSAP', 'Tailwind CSS'],
     image: new URL('../assets/image_project/Milk&Madu/Thumbnail MM.webp', import.meta.url).href,
     heroImage: new URL('../assets/image_project/Milk&Madu/Preview Project.webp', import.meta.url).href,
     gallery: [
@@ -35,7 +35,7 @@ export const projects = [
     summary: 'Beachfront lifestyle destination in Seminyak, delivering an immersive digital experience for reservations, dining, and curated events.',
     description: 'Immersive digital presence for Cocoon Beach Club, highlighting beachfront lifestyle, dining experiences, events calendar, and reservations.',
     liveUrl: 'https://cocoonbeachclub.com/',
-    tools: ['WordPress', 'Tailwind CSS', 'GSAP'],
+    tools: ['WordPress', 'Tailwind CSS'],
     image: new URL('../assets/image_project/Cocoon Beach Club/Thumbnail_Cocoon.webp', import.meta.url).href,
     heroImage: new URL('../assets/image_project/Cocoon Beach Club/Preview_project.webp', import.meta.url).href,
     gallery: [
@@ -59,7 +59,7 @@ export const projects = [
     summary: 'Comprehensive group portal connecting iconic beach venues, dining concepts, and hospitality operations across Bali.',
     description: 'Corporate hub and lifestyle portal showcasing the venues, culinary brands, and hospitality experiences across Bali 66 (Double Six Group).',
     liveUrl: 'https://bali66.com/',
-    tools: ['Wordpress','React', 'Tailwind CSS', 'GSAP'],
+    tools: ['Wordpress', 'Tailwind CSS', 'GSAP'],
     image: new URL('../assets/image_project/Bali66/Thumbnail_bali66.webp', import.meta.url).href,
     heroImage: new URL('../assets/image_project/Bali66/Preview Project.webp', import.meta.url).href,
     gallery: [
@@ -79,10 +79,10 @@ export const projects = [
     category: 'Villa & Hospitality Booking',
     year: '2025',
     subtitle: 'Villa Booking & Showcase',
-    role: 'Full-stack Developer',
+    role: 'Frontend Developer',
     summary: 'Architectural villa showcase and direct booking platform designed with immersive visual tours and smooth room selection.',
     description: 'Academic final project delivering a comprehensive villa reservation platform featuring room previews, interactive booking management, and luxury hospitality branding.',
-    tools: ['React.js', 'Tailwind CSS'],
+    tools: ['HTML5', 'Tailwind CSS', 'React.js', 'Tailwind CSS'],
     image: new URL('../assets/image_project/Final Project Website Villa/Thumbnail.webp', import.meta.url).href,
     heroImage: new URL('../assets/image_project/Final Project Website Villa/Preview Project.webp', import.meta.url).href,
     gallery: [

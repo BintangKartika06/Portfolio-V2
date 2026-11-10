@@ -94,7 +94,7 @@ export default function FullscreenNav({ isOpen, onClose, buttonCoords }) {
 
   const menuItems = [
     { number: '01', label: 'GITHUB', href: 'https://github.com/bintangkartika06' },
-    { number: '02', label: 'UPWORK', href: 'https://upwork.com' },
+    { number: '02', label: 'UPWORK', href: 'https://www.upwork.com/freelancers/~01751bab88ea60d447?mp_source=share' },
     { number: '03', label: 'LINKEDIN', href: 'https://linkedin.com/bintangkartika06' },
     { number: '04', label: 'MAIL', href: 'mailto:bintangkartika3008@gmail.com' },
   ]

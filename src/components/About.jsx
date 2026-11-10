@@ -18,7 +18,7 @@ export default function About() {
     'Frontend Development',
     'WordPress Development',
     'UI/UX Implementation',
-    'Web & SEO Optimization',
+    'Web & SEO - GEO Optimization',
   ]
 
   useEffect(() => {
@@ -158,7 +158,7 @@ export default function About() {
             <p ref={(el) => (bioParasRef.current[0] = el)}>
               I&apos;m{' '}
               <strong className="font-bold text-black">
-                I Made Bintang Kartika Yasa
+                Bintang Kartika
               </strong>
               , Web Developer with experience building and maintaining responsive websites across real industries. Skilled in WordPress, Laravel, and React — with a strong eye for clean CSS and frontend detail. I&apos;ve successfully deployed 50+ production websites, maintained 5+ outlet sites, and worked across teams to deliver solutions that actually work.
             </p>
