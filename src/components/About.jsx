@@ -15,10 +15,10 @@ export default function About() {
   const bioParasRef = useRef([])
 
   const skills = [
-    'Frontend Development',
-    'WordPress Development',
+    'Frontend Developer',
+    'WordPress Developer',
     'UI/UX Implementation',
-    'Web & SEO Optimization',
+    'Web & SEO - GEO Optimization',
   ]
 
   useEffect(() => {
@@ -118,7 +118,7 @@ export default function About() {
           </div>
           <div ref={contactLinkRef} className="pt-1">
             <a
-              href="mailto:contact@bintangkartika.com"
+              href="mailto:bintangkartika3008@gmail.com"
               className="text-xs font-mono tracking-widest text-zinc-600 hover:text-black uppercase transition-colors inline-block"
             >
               [ CONTACT ]
@@ -158,7 +158,7 @@ export default function About() {
             <p ref={(el) => (bioParasRef.current[0] = el)}>
               I&apos;m{' '}
               <strong className="font-bold text-black">
-                I Made Bintang Kartika Yasa
+                Bintang Kartika
               </strong>
               , Web Developer with experience building and maintaining responsive websites across real industries. Skilled in WordPress, Laravel, and React — with a strong eye for clean CSS and frontend detail. I&apos;ve successfully deployed 50+ production websites, maintained 5+ outlet sites, and worked across teams to deliver solutions that actually work.
             </p>

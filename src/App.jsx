@@ -88,7 +88,7 @@ function App() {
     setIsReady(true)
     setTimeout(() => {
       ScrollTrigger.refresh()
-    }, 120)
+    }, 800)
   }
 
   // Navigation: Forward uses Curtain Transition; Back uses Option 1 (Soft Clean Fade)
@@ -308,7 +308,7 @@ function App() {
           <img
             src={logoLoadScreen}
             alt="Bintang Kartika Logo"
-            className="w-36 sm:w-44 md:w-52 h-auto object-contain brightness-0 invert opacity-90 select-none pointer-events-none"
+            className="w-36 sm:w-44 md:w-52 h-auto object-contain select-none pointer-events-none"
             draggable="false"
           />
         </div>

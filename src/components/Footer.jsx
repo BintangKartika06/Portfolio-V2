@@ -453,7 +453,7 @@ export default function Footer({ onNavigatePlayground }) {
                 LinkedIn
               </a>
               <a
-                href="https://upwork.com"
+                href="https://www.upwork.com/freelancers/~01751bab88ea60d447?mp_source=share"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-white transition-colors duration-200"
