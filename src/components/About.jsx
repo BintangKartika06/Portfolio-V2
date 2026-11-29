@@ -15,8 +15,8 @@ export default function About() {
   const bioParasRef = useRef([])
 
   const skills = [
-    'Frontend Development',
-    'WordPress Development',
+    'Frontend Developer',
+    'WordPress Developer',
     'UI/UX Implementation',
     'Web & SEO - GEO Optimization',
   ]
