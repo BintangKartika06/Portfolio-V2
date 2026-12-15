@@ -127,7 +127,7 @@ export default function Preloader({ onComplete }) {
       >
         <div
           ref={logoWrapperRef}
-          className="flex items-center justify-center px-6 will-change-transform transform-gpu"
+          className="flex items-center justify-center px-6 opacity-0 will-change-transform transform-gpu"
         >
           <img
             src={logoLoadScreen}

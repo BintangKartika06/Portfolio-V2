@@ -9,7 +9,7 @@ const __dirname = path.dirname(__filename)
 const rootDir = path.resolve(__dirname, '..')
 const distDir = path.resolve(rootDir, 'dist')
 
-const BASE_URL = (process.env.SITE_URL || 'https://bintang-portfolio.vercel.app').replace(/\/$/, '')
+const BASE_URL = (process.env.SITE_URL || 'https://bintangkartika.my.id').replace(/\/$/, '')
 const DEFAULT_IMAGE = `${BASE_URL}/og-image.png`
 
 function ensureDir(dirPath) {
@@ -69,8 +69,14 @@ function replaceMetaTags(template, { title, description, url, image, type = 'web
   return html
 }
 
-function injectBody(template, bodyContent) {
-  return template.replace('<div id="root"></div>', `<div id="root">${bodyContent}</div>`)
+function injectBody(template, bodyContent, splashBg = '#ffffff') {
+  const noscriptFallback = '<noscript><style>#initial-splash{display:none!important;}</style></noscript>'
+  const withNoscript = template.includes('#initial-splash')
+    ? template
+    : template.replace('</head>', `    ${noscriptFallback}\n  </head>`)
+
+  const splashCurtain = `<div id="initial-splash" aria-hidden="true" style="position:fixed;inset:0;z-index:9998;background-color:${splashBg};pointer-events:none;"></div>`
+  return withNoscript.replace('<div id="root"></div>', `<div id="root">${splashCurtain}${bodyContent}</div>`)
 }
 
 // Generate Semantic HTML for Home
@@ -210,7 +216,7 @@ function runPrerender() {
     image: DEFAULT_IMAGE,
     type: 'website',
   }
-  const playgroundHtml = injectBody(replaceMetaTags(baseTemplate, playgroundMeta), generatePlaygroundBody())
+  const playgroundHtml = injectBody(replaceMetaTags(baseTemplate, playgroundMeta), generatePlaygroundBody(), '#0A0A0A')
   fs.writeFileSync(path.resolve(playgroundDir, 'index.html'), playgroundHtml, 'utf8')
   console.log('  ✓ [Route] /playground -> dist/playground/index.html')
 
